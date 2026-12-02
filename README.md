@@ -1,5 +1,7 @@
 # claude-code-mods
 
+![claude-code-mods の見出し。画面の板に、ペイン・帯・トーストの部品をはめ込むところ](docs/hero.png)
+
 [English](README.en.md)
 
 Claude Code の関数フック mod を集めたリポジトリです。

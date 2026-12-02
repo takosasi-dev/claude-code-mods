@@ -1,5 +1,7 @@
 # claude-code-mods
 
+![claude-code-mods banner: a screen board with pane, band and toast pieces being fitted into it](docs/hero.png)
+
 [日本語](README.md)
 
 A collection of function-hook mods for Claude Code.
